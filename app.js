@@ -104,11 +104,11 @@
       link.rel = "noopener noreferrer";
       link.addEventListener("click", () => trackEvent("whatsapp_order_click"));
     } else {
-      link.href = "#visite";
-      link.addEventListener("click", (event) => {
-        event.preventDefault();
-        announce("Configure o número de WhatsApp no arquivo site.config.js para ativar os pedidos.");
-      });
+      link.href = "#cardapio";
+      const label = Array.from(link.childNodes).find((node) => node.nodeType === Node.TEXT_NODE);
+      if (label) label.textContent = "Ver cardápio ";
+      const icon = link.querySelector("span");
+      if (icon) icon.textContent = "↓";
     }
   });
 
@@ -396,7 +396,9 @@
   });
   document.querySelector(".checkout-button").addEventListener("click", () => {
     if (!config.whatsapp) {
-      announce("Configure o número de WhatsApp no arquivo site.config.js para ativar os pedidos.");
+      const notice = document.querySelector(".order-notice");
+      notice.textContent = "Pedidos pelo WhatsApp ainda não estão ativados. Configure o número em site.config.js.";
+      notice.hidden = false;
       return;
     }
     const isDelivery = fulfillmentSelect.value === "delivery";

@@ -13,7 +13,7 @@ Duplique a pasta para cada cliente e edite `site.config.js`:
 - **Prova social e privacidade:** `reviews` e `privacyText`. Use apenas avaliações reais autorizadas e ajuste o aviso às práticas do negócio.
 - **Métricas opcionais:** `analyticsMeasurementId` aceita um ID de medição GA4. A ferramenta só é carregada após consentimento; os eventos incluem adição ao carrinho e clique para continuar no WhatsApp. Isso não confirma vendas concluídas: para medir conversões/vendas, conecte o sistema de pedidos ou o ponto de venda.
 
-Preços são valores numéricos em reais (por exemplo, `32.90`). O telefone do WhatsApp precisa conter código do país, DDD e número, somente dígitos, como `5511999999999`. Sem esse número, o site não abre um link de pedido. O carrinho monta itens, adicionais, endereço e observações; a confirmação e o pagamento são tratados pela equipe no WhatsApp, não pelo site.
+Preços são valores numéricos em reais (por exemplo, `32.90`). O telefone do WhatsApp precisa conter código do país, DDD e número, somente dígitos, como `5511999999999`. Sem esse número, os botões levam ao cardápio e o carrinho avisa que pedidos pelo WhatsApp ainda não estão ativos. O carrinho monta itens, adicionais, endereço e observações; a confirmação e o pagamento são tratados pela equipe no WhatsApp, não pelo site.
 
 O arquivo vem com conteúdo ilustrativo. `demo: true` mantém o aviso de demonstração visível; mude para `false` somente quando o conteúdo estiver aprovado. Fotos de exemplo vêm do Unsplash: antes de publicar para um cliente, substitua por fotos próprias ou confirme a licença comercial. Confirme preços, ingredientes, alergênicos, taxas, horários, áreas atendidas e autorizações de marca e imagem.
 
