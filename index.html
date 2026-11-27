@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171714">
+    <meta name="description" content="Hambúrgueres artesanais feitos na hora. Confira o cardápio e peça pelo WhatsApp.">
+    <title>Brasa &amp; Pão — Hambúrguer de verdade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="site.config.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Voltar ao início">
+        <span class="brand-mark" data-monogram aria-hidden="true">BP</span>
+        <span class="brand-name" data-site-name>Brasa &amp; Pão</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="sr-only">Abrir menu</span>
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#promocoes">Promoções</a>
+        <a href="#historia">Nossa casa</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#visite">Onde estamos</a>
+        <a class="button button-small order-link" href="#visite">Peça agora <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-image" role="img" aria-label="Hambúrguer artesanal servido com batatas"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> <span data-tagline>Feito na brasa. Feito pra você.</span></p>
+          <h1 data-hero-title>O SEU PRÓXIMO<br>HAMBÚRGUER<br><span>FAVORITO.</span></h1>
+          <p class="hero-copy" data-hero-copy>Pão macio, carne suculenta e ingredientes que fazem cada mordida valer a pena.</p>
+          <a class="button" href="#cardapio">Conheça o cardápio <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="note-dot"></span> <span data-open-status>Consulte nosso horário</span></div>
+        </div>
+        <div class="hero-index" aria-hidden="true"><span>01</span> / 03</div>
+      </section>
+
+      <section class="highlights" aria-label="Diferenciais">
+        <p><span>01</span> <span data-highlight="0">Carne selecionada</span></p>
+        <p><span>02</span> <span data-highlight="1">Pão fresquinho</span></p>
+        <p><span>03</span> <span data-highlight="2">Feito na hora</span></p>
+        <p class="highlight-tag" data-highlight="3">Sabor de verdade, sempre.</p>
+      </section>
+
+      <section class="promo-section section-wrap" id="promocoes">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Vantagens da casa</p>
+            <h2>BOA PEDIDA.<br><span>TODO DIA.</span></h2>
+          </div>
+          <p class="section-intro">Combos e ofertas para deixar seu próximo pedido ainda melhor.</p>
+        </div>
+        <div class="promo-grid"></div>
+      </section>
+
+      <section class="menu-section section-wrap" id="cardapio">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Escolha o seu</p>
+            <h2>FEITO PRA<br><span>MATAR A FOME.</span></h2>
+          </div>
+          <p class="section-intro">Dos clássicos que abraçam aos favoritos da casa. Tudo preparado na hora, do nosso jeito.</p>
+        </div>
+        <div class="menu-filters" role="group" aria-label="Filtrar itens do cardápio"></div>
+        <div class="menu-grid" aria-live="polite"></div>
+        <p class="menu-footnote">* Demonstração: fotos e itens ilustrativos. Confirme disponibilidade, ingredientes e alergênicos com a equipe.</p>
+        <section class="cart-section" aria-labelledby="cart-title" hidden>
+          <div class="cart-heading">
+            <div>
+              <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Seu pedido</p>
+              <h2 id="cart-title">QUASE<br><span>PRONTO.</span></h2>
+            </div>
+            <button type="button" class="text-button clear-cart">Esvaziar pedido</button>
+          </div>
+          <ul class="cart-items"></ul>
+          <div class="cart-totals"></div>
+          <div class="checkout-fields">
+            <label>Como prefere receber?
+              <select class="fulfillment-select">
+                <option value="delivery">Entrega</option>
+                <option value="pickup">Retirada no local</option>
+              </select>
+            </label>
+            <label class="delivery-address-field">Endereço para entrega
+              <input class="delivery-address" type="text" autocomplete="street-address" placeholder="Rua, número e bairro">
+            </label>
+            <label>Observações do pedido
+              <textarea class="order-notes" rows="2" placeholder="Ex.: tirar cebola, ponto da carne..."></textarea>
+            </label>
+          </div>
+          <button type="button" class="button checkout-button">Continuar pelo WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="cart-disclaimer">O pedido e a disponibilidade serão confirmados pela equipe no WhatsApp. Pagamento não é processado neste site.</p>
+        </section>
+      </section>
+
+      <section class="story-section" id="historia">
+        <div class="story-photo" role="img" aria-label="Hambúrguer artesanal preparado na chapa"></div>
+        <div class="story-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Um pouco da casa</p>
+          <h2>SEM PRESSA.<br><span>SEM SEGREDO.</span></h2>
+          <p class="story-copy" data-story-copy>A gente acredita que um bom hambúrguer começa com bons ingredientes e termina com todo mundo querendo mais. Por isso, cuidamos de cada detalhe — da chapa quente ao último molho.</p>
+          <a class="text-link" href="#visite">Venha conhecer <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="reviews-section section-wrap" id="avaliacoes">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Quem já provou</p>
+            <h2>PALAVRA<br><span>DE CLIENTE.</span></h2>
+          </div>
+          <p class="section-intro">Depoimentos reais ajudam novos clientes a conhecer a casa.</p>
+        </div>
+        <div class="reviews-grid"></div>
+        <p class="demo-note" data-demo-note>Conteúdo e avaliações abaixo são exemplos demonstrativos, não depoimentos reais.</p>
+      </section>
+
+      <section class="visit-section section-wrap" id="visite">
+        <div class="visit-heading">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Sua próxima parada</p>
+          <h2>VEM PRA<br><span>MESA.</span></h2>
+        </div>
+        <div class="visit-details">
+          <div class="detail-block">
+            <h3>Endereço</h3>
+            <p data-address>Adicione o endereço da hamburgueria no arquivo de configuração.</p>
+            <a class="text-link directions-link" href="#visite">Ver no mapa <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="detail-block">
+            <h3>Horários</h3>
+            <ul class="hours-list"></ul>
+            <p class="live-status" data-live-status aria-live="polite"></p>
+          </div>
+          <div class="detail-block delivery-details">
+            <h3>Entrega e retirada</h3>
+            <p data-delivery-info></p>
+            <p data-delivery-areas></p>
+          </div>
+          <div class="detail-block contact-details">
+            <h3>Fale com a gente</h3>
+            <a class="text-link phone-link" href="#" hidden></a>
+            <a class="text-link instagram-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Instagram <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="visit-cta">
+            <p>Já deu fome?</p>
+            <a class="button order-link" href="#visite">Peça pelo WhatsApp <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="privacy-section section-wrap" id="privacidade">
+        <h2>PRIVACIDADE<br><span>E TRANSPARÊNCIA.</span></h2>
+        <p data-privacy-copy>Este modelo não recebe pagamentos nem armazena pedidos. Ao continuar pelo WhatsApp, você compartilha os dados da conversa com a hamburgueria. Atualize este aviso conforme as práticas reais do estabelecimento antes de publicar.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#inicio">
+        <span class="brand-mark" data-monogram aria-hidden="true">BP</span>
+        <span class="brand-name" data-site-name>Brasa &amp; Pão</span>
+      </a>
+      <p data-footer-copy>Feito com carinho e uma chapa bem quente.</p>
+      <div class="footer-social">
+        <a class="footer-instagram" href="#" target="_blank" rel="noopener noreferrer" hidden>Instagram ↗</a>
+        <a href="#privacidade">Privacidade</a>
+      </div>
+      <a class="back-top" href="#inicio">Voltar ao topo ↑</a>
+      <small><span data-demo-banner>MODELO DEMONSTRATIVO</span> · © <span id="current-year"></span> <span data-site-name>Brasa &amp; Pão</span>. Todos os direitos reservados.</small>
+    </footer>
+    <p class="sr-only" id="order-status" role="status" aria-live="polite"></p>
+    <aside class="consent-banner" data-consent-banner hidden aria-label="Preferências de privacidade">
+      <p>Podemos usar analytics para entender visitas e melhorar o site. Nenhum dado de analytics será enviado sem sua autorização.</p>
+      <button type="button" class="consent-accept">Aceitar analytics</button>
+      <button type="button" class="consent-reject">Recusar</button>
+    </aside>
+  </body>
+</html>
